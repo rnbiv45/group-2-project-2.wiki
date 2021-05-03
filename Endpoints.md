@@ -25,22 +25,17 @@ PATCH `/users/:user-id`
 
 ## Card
 
-### collect new card
-**POST** `/newcard?user=user-id`
-
-Could be time limited? "User can only get a new random card every X minutes."
-
-### view user's cards
-**GET** `/users/:user-id/cards`
+### add new card
+**POST** `/cards` *admin only*
 
 ### view all cards / owned cards
 **GET** `/cards`
-* `?type=` *monster, spell, trap etc.*
-* `?element=` *earth, wind, fire water*
-* `?rarity=`
-* `?effects=`
-* `?banned=`
-* `?owned=`
+* `?type=` *(monster, spell, trap, etc.)*
+* `?element=` *(earth, wind, fire water)*
+* `?rarity=` *(common, uncommon, rare, legendary, etc.)*
+* `?effects=` *(quick, flying, guardian, etc.)*
+* `?banned=` *(true, false)*
+* `?owned=` *(true, false)*
 
 ### view specific card
 **GET** `/cards/:card-id`
@@ -51,13 +46,21 @@ PATCH `/cards/:card-id` *admin only*
 ### delete card
 **DELTE** `/cards/:card-id` *admin only*
 
+### collect new card
+**POST** `/users/:user-id/cards`
+
+Could be time limited? "User can only get a new random card every X minutes."
+
+### view user's cards
+**GET** `/users/:user-id/cards`
+
 ## remove card from player
 **DELTE** `/users/:user-id/cards/:card-id
 
 ## Deck
 
-CRUD `/cards`
+**CRUD** `/cards`
 
 ## Trade
 
-CRUD `/decks`
+**CRUD** `/decks`
