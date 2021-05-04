@@ -23,6 +23,8 @@ PATCH `/users/:user-id`
 ### ban user
 **DELETE** `/users/:user-id` *admin only* 
 
+---
+
 ## Card
 
 ### add new card
@@ -41,7 +43,7 @@ PATCH `/users/:user-id`
 **GET** `/cards/:card-id`
 
 ### update card
-PATCH `/cards/:card-id` *admin only*
+**PATCH** `/cards/:card-id` *admin only*
 
 ### delete card
 **DELTE** `/cards/:card-id` *admin only*
@@ -54,13 +56,27 @@ Could be time limited? "User can only get a new random card every X minutes."
 ### view user's cards
 **GET** `/users/:user-id/cards`
 
-## remove card from player
-**DELTE** `/users/:user-id/cards/:card-id
+### remove card from player
+**DELETE** `/users/:user-id/cards/:card-id`
+
+---
 
 ## Deck
 
-**CRUD** `/cards`
+### create new deck attached to user
+**POST** `/users/:user-id/decks`
+
+### get deck attached to user
+**GET** `/users/:user-id/decks/:deck-id`
+
+### update deck attached to user
+**PATCH** `/users/:user-id/decks/:deck-id`
+
+### remove deck attached to user
+**DELETE** `/users/:user-id/decks/:deck-id`
+
+---
 
 ## Trade
 
-**CRUD** `/decks`
+*TBD*
