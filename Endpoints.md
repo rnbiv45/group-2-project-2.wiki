@@ -46,7 +46,7 @@ PATCH `/users/:user-id`
 **PATCH** `/cards/:card-id` *admin only*
 
 ### delete card
-**DELTE** `/cards/:card-id` *admin only*
+**DELETE** `/cards/:card-id` *admin only*
 
 ### collect new card
 **POST** `/users/:user-id/cards`
